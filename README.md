@@ -1,8 +1,8 @@
-# Professional Data Analytics & Project Management
+# Professional Project Management & Data Analytics
 
 # Fernando Muñoz Rivadeneira
 
-## Data Analyst | Project & Program Manager | Technology & Operations Leader
+## Project & Program Manager | Data Analyst | Technology & Operations Leader
 
 ![fxmr Logo](assets/fxmr-logo.png)
 
